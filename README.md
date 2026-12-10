@@ -1,6 +1,6 @@
 # Hi, I'm Yusuf Emre Çelik 👋
 
-Web and mobile developer from Türkiye. I build real estate platforms, small games and tools,
+Web and mobile developer from Türkiye. I build web apps, small games and tools,
 mostly with React, Next.js and Python.
 
 🌐 [ysfcelik.com](https://ysfcelik.com)
@@ -15,7 +15,6 @@ mostly with React, Next.js and Python.
 
 | Project | What it is | Stack | Live |
 |---|---|---|---|
-| KYNC Emlak (private repo) | Real estate listing site with map view, admin panel and its own REST API | Next.js, TypeScript, Tailwind, Leaflet, FastAPI, MySQL | [open](https://kync-frontend.vercel.app) |
 | [ShoeMall-ReactJs](https://github.com/Ysfemre/ShoeMall-ReactJs) | Shoe store with search, favorites and cart | React, React Router | [open](https://ysfemre.github.io/ShoeMall-ReactJs/) |
 | [YSF-Hotel](https://github.com/Ysfemre/YSF-Hotel) | Hotel reservation demo with PDF receipt | React, React Router | [open](https://ysfemre.github.io/YSF-Hotel/) |
 | [YSFlix](https://github.com/Ysfemre/YSFlix) | Movie catalog with search and genre filter | Vanilla JavaScript | [open](https://ysfemre.github.io/YSFlix/) |
