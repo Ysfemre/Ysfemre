@@ -1,17 +1,26 @@
 # Hi, I'm Yusuf Emre Çelik 👋
 
-Web and mobile developer from Türkiye. I build web apps, small games and tools,
-mostly with React, Next.js and Python.
+Computer engineer and full stack & mobile developer from Türkiye. I take products from design
+to a live server, mostly with React, Next.js, Node.js, Flutter and PostgreSQL.
 
-🌐 [ysfcelik.com](https://ysfcelik.com)
+💼 [LinkedIn](https://www.linkedin.com/in/yusufemrecelikk/) · 🎓 B.Sc. Computer Engineering, Burdur Mehmet Akif Ersoy University (2026, Certificate of Honor)
+
+## Main projects
+
+| Project | What it is | Stack | Status |
+|---|---|---|---|
+| [HatayApp](https://github.com/Ysfemre/HatayApp) | City guide and community platform for Hatay | Next.js, React, TypeScript, SQLite | [live](https://www.hatayapp.com) |
+| [EmlakSaham](https://github.com/Ysfemre/EmlakSaham) | Social real estate platform, web and mobile | Flutter, Preact, Node.js, PostgreSQL, Socket.IO | [preview](https://emlaksaham.com) |
 
 ## Tech
 
 **Frontend:** React · Next.js · TypeScript · JavaScript · Tailwind CSS · HTML/CSS  
-**Backend:** Python · FastAPI · MySQL  
-**Also:** C · C# · Git · Vercel · GitHub Pages
+**Mobile:** Flutter (Dart)  
+**Backend:** Node.js (Express) · Python (FastAPI) · C# / ASP.NET · Socket.IO  
+**Databases:** PostgreSQL · MySQL · MSSQL · SQLite · Firebase · Supabase  
+**Infrastructure:** Linux · nginx · PM2 · Git · Vercel · GitHub Pages
 
-## Selected projects
+## Other projects
 
 | Project | What it is | Stack | Live |
 |---|---|---|---|
