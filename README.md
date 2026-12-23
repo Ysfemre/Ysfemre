@@ -1,6 +1,6 @@
 # Hi, I'm Yusuf Emre Çelik 👋
 
-Computer engineer and full stack & mobile developer from Türkiye. I take products from design
+Computer engineer from Türkiye. I take products from design
 to a live server, mostly with React, Next.js, Node.js, Flutter and PostgreSQL.
 
 💼 [LinkedIn](https://www.linkedin.com/in/yusufemrecelikk/) · 🎓 B.Sc. Computer Engineering, Burdur Mehmet Akif Ersoy University (2026, Certificate of Honor)
